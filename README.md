@@ -205,6 +205,7 @@
 | [0029-divide-two-integers](https://github.com/Luv-Malik/Leet-Code/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/Luv-Malik/Leet-Code/tree/master/0066-plus-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Luv-Malik/Leet-Code/tree/master/0241-different-ways-to-add-parentheses) |
+| [0319-bulb-switcher](https://github.com/Luv-Malik/Leet-Code/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Luv-Malik/Leet-Code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Luv-Malik/Leet-Code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/Luv-Malik/Leet-Code/tree/master/1201-ugly-number-iii) |
@@ -438,4 +439,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Luv-Malik/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Luv-Malik/Leet-Code/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
