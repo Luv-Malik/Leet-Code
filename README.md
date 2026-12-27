@@ -25,6 +25,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Luv-Malik/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Luv-Malik/Leet-Code/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Luv-Malik/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Luv-Malik/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -220,6 +221,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Luv-Malik/Leet-Code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Luv-Malik/Leet-Code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Luv-Malik/Leet-Code/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/Luv-Malik/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -337,6 +339,7 @@
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Luv-Malik/Leet-Code/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Luv-Malik/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Luv-Malik/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Ordered Set
 |  |
 | ------- |
