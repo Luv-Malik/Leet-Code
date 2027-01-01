@@ -140,6 +140,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Luv-Malik/Leet-Code/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Luv-Malik/Leet-Code/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Luv-Malik/Leet-Code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Luv-Malik/Leet-Code/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -454,4 +455,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Luv-Malik/Leet-Code/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Luv-Malik/Leet-Code/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
